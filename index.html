@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Georgii Stepiko | FAA Commercial Pilot &amp; Ground Instructor</title>
+  <meta name="description" content="FAA Commercial Pilot (ASEL, Instrument) &amp; Advanced Ground Instructor based in the San Francisco Bay Area (SJC / KRHV). Available for aircraft ferrying, safety pilot services, and ground instruction." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --primary: #0f2942;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0b1f33 0%, #163a5f 100%);
+      color: #ffffff;
+      padding: 56px 0 48px;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      color: #e2e8f0;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 2.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 1.15rem;
+      color: #cbd5e1;
+      margin-bottom: 24px;
+      max-width: 680px;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+    }
+
+    .btn-outline:hover {
+      background-color: rgba(255, 255, 255, 0.1);
+      border-color: #ffffff;
+    }
+
+    section {
+      padding: 40px 0 12px;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      color: var(--primary);
+      margin-bottom: 18px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 14px;
+      text-align: center;
+    }
+
+    .stat-value {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-top: 4px;
+    }
+
+    .note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.93rem;
+      color: var(--text);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    ul.clean-list {
+      list-style: none;
+    }
+
+    ul.clean-list li {
+      padding: 7px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.94rem;
+    }
+
+    ul.clean-list li:last-child {
+      border-bottom: none;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 8px 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+    }
+
+    td.num, th.num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 24px;
+      margin-top: 8px;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin-top: 14px;
+      font-size: 0.96rem;
+    }
+
+    .contact-links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-links a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 48px;
+      padding: 24px 0 36px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 1.85rem; }
+      header { padding: 40px 0 36px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="badge">San Francisco Bay Area, CA &bull; SJC / KRHV</div>
+      <h1>Georgii Stepiko</h1>
+      <p class="subtitle">
+        FAA Commercial Pilot (ASEL, Instrument) &amp; Advanced Ground Instructor.
+        Available for single-engine aircraft ferrying, safety pilot support, and ground instruction.
+      </p>
+      <div class="cta-group">
+        <a href="#contact" class="btn btn-primary">Request a Ferry Quote / Contact</a>
+        <a href="Georgii_Stepiko_Pilot_Resume.pdf" class="btn btn-outline" target="_blank" rel="noopener">Download Pilot Resume (PDF)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="flight-time">
+      <h2>Flight Experience Summary</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value">570.2</div>
+          <div class="stat-label">Total Flight Time</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">426.8</div>
+          <div class="stat-label">PIC Time</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">125.8</div>
+          <div class="stat-label">Cross-Country</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">79.0</div>
+          <div class="stat-label">Complex</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">61.4</div>
+          <div class="stat-label">High-Performance</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">51.6</div>
+          <div class="stat-label">Instrument</div>
+        </div>
+      </div>
+      <p class="note">
+        Actual aircraft hours shown (excludes 14.7 hrs FTD). Accident- and incident-free. Current IFR &amp; Flight Review.
+      </p>
+    </section>
+
+    <section id="services">
+      <h2>Aviation Services</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <h3>Aircraft Ferry &amp; Repositioning</h3>
+          <p>
+            Reliable single-engine piston ferrying for pre-buy inspections, annuals, avionics/paint upgrades, and buyer deliveries across California, the West Coast (NV, AZ, OR, WA), and nationwide. Transparent day-rate or flat mission quotes.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Safety Pilot (Bay Area)</h3>
+          <p>
+            Experienced Part 91 safety pilot for aircraft owners and club members based at KRHV, KPAO, KSQL, KLVK, and E16 maintaining IFR currency or flying cross-country trips.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Ground Instruction (AGI)</h3>
+          <p>
+            One-on-one FAA ground instruction via Zoom or in person (Private, Instrument, Commercial knowledge preparation, airspace, weather, and avionics procedures).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="qualifications">
+      <div class="two-col">
+        <div class="card">
+          <h3>Certificates &amp; Endorsements</h3>
+          <ul class="clean-list">
+            <li><strong>Commercial Pilot:</strong> Airplane Single-Engine Land (ASEL)</li>
+            <li><strong>Ratings:</strong> Instrument Airplane</li>
+            <li><strong>Instructor:</strong> Advanced Ground Instructor (AGI); IGI / CFII in progress</li>
+            <li><strong>Endorsements:</strong> Complex &amp; High-Performance</li>
+            <li><strong>UAS:</strong> FAA Remote Pilot (Part 107)</li>
+            <li><strong>Status:</strong> U.S. Citizen &bull; Valid U.S. Passport &bull; SJC/SFO/OAK positioning access</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Primary Aircraft Experience</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Make &amp; Model</th>
+                <th class="num">Total</th>
+                <th class="num">PIC</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Cessna 172 Skyhawk</td>
+                <td class="num">350.0</td>
+                <td class="num">257.4</td>
+              </tr>
+              <tr>
+                <td>Cessna 172RG Cutlass (Complex)</td>
+                <td class="num">75.2</td>
+                <td class="num">51.5</td>
+              </tr>
+              <tr>
+                <td>Cessna 182 Skylane (HP)</td>
+                <td class="num">57.6</td>
+                <td class="num">51.5</td>
+              </tr>
+              <tr>
+                <td>Piper PA-28A Cherokee</td>
+                <td class="num">30.7</td>
+                <td class="num">21.9</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="note">Additional flight time in Piper Archer, Citabria, and Cessna 152.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact &amp; Availability</h2>
+      <div class="contact-box">
+        <p>
+          Available for weekend regional repositioning and scheduled cross-country ferry missions.
+          Logbook copies, certificate scans, and pilot details are ready upon request for insurance underwriting.
+        </p>
+        <div class="contact-links">
+          <span><strong>Phone / Text:</strong> <a href="tel:+16692435579">(669) 243-5579</a></span>
+          <span><strong>Email:</strong> <a href="mailto:stepikogs@gmail.com">stepikogs@gmail.com</a></span>
+          <span><strong>Location:</strong> San Francisco Bay Area, CA (KRHV / SJC)</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 Georgii Stepiko. All flight operations conducted in accordance with 14 CFR Part 91.
+    </div>
+  </footer>
+
+</body>
+</html>
