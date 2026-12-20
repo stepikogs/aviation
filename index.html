@@ -117,10 +117,15 @@
       <h2>Contact &amp; Availability</h2>
       <div class="contact-box">
         <p>Available for weekend regional repositioning and scheduled cross-country ferry missions. <br> Logbook and certificate copies ready upon request.</p>
-        <div class="contact-links">
-          <span><strong>Phone / Text:</strong> <a href="tel:+16692435579">(669) 243-5579</a></span>
-          <span><strong>Email:</strong> <a href="mailto:stepikogs@gmail.com">stepikogs@gmail.com</a></span>
-          <span><strong>Location:</strong> San Francisco Bay Area, CA (KRHV / KSJC)</span>
+        <div class="contact-links" id="contact-links"></div>
+          <script>
+            const p = ["669", "243", "5579"], u = "stepikogs", d = "gmail.com";
+            document.getElementById("contact-links").innerHTML =
+              `<span><strong>Phone / Text:</strong> <a href="tel:+1${p.join("")}">(${p[0]}) ${p[1]}-${p[2]}</a></span>` +
+              `<span><strong>Email:</strong> <a href="mailto:${u}@${d}">${u}@${d}</a></span>` +
+              `<span><strong>Location:</strong> San Francisco Bay Area, CA (KRHV / KSJC)</span>`;
+          </script>
+
         </div>
       </div>
     </section>
